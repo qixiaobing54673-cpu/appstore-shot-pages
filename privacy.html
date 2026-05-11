@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · App Store Shot Workshop Companion</title>
+    <meta name="description" content="Privacy policy for App Store Shot Workshop · Companion." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="logo">A</span>
+          <span>App Store Shot Companion</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+        </div>
+      </nav>
+
+      <section class="section card">
+        <span class="eyebrow">Last updated: 2026-05-11</span>
+        <h1>Privacy Policy</h1>
+        <p class="lead">
+          App Store Shot Workshop · Companion captures the current browser tab as a PNG file and shares the same Gumroad Pro license flow with the App Store Shot Workshop Figma plugin.
+        </p>
+      </section>
+
+      <section class="section card">
+        <h2>Data the extension processes</h2>
+        <ul>
+          <li><strong>Current tab screenshot:</strong> generated only after the user clicks the capture button.</li>
+          <li><strong>Gumroad License Key:</strong> entered by the user to activate Pro access.</li>
+          <li><strong>Gumroad sale ID and verification timestamp:</strong> returned by Gumroad after a successful license check.</li>
+        </ul>
+      </section>
+
+      <section class="section card">
+        <h2>How data is stored</h2>
+        <ul>
+          <li>Screenshots are downloaded directly to the user's local device.</li>
+          <li>The extension does not upload screenshots to any server controlled by the developer.</li>
+          <li>License information is stored locally using <code>chrome.storage.local</code>.</li>
+          <li>The user can clear the locally stored license from the extension popup.</li>
+        </ul>
+      </section>
+
+      <section class="section card">
+        <h2>Network requests</h2>
+        <p>The extension sends the entered License Key to Gumroad's official License Verify API:</p>
+        <p><a class="link" href="https://api.gumroad.com/v2/licenses/verify">https://api.gumroad.com/v2/licenses/verify</a></p>
+        <p>This request is used only to confirm whether the License Key belongs to the App Store Shot Workshop Pro product and whether the purchase has been refunded or charged back.</p>
+      </section>
+
+      <section class="section card">
+        <h2>Data sharing</h2>
+        <p>The extension does not:</p>
+        <ul>
+          <li>Sell user data.</li>
+          <li>Track browsing history.</li>
+          <li>Upload captured screenshots.</li>
+          <li>Share screenshot content with third-party analytics or advertising services.</li>
+        </ul>
+        <p>The only third-party service contacted by the extension is Gumroad, solely for license verification.</p>
+      </section>
+
+      <section class="section card">
+        <h2>Chrome permissions</h2>
+        <ul>
+          <li><strong>activeTab:</strong> used to capture the current tab after the user clicks the extension.</li>
+          <li><strong>storage:</strong> used to save local license activation state.</li>
+          <li><strong>https://api.gumroad.com/:</strong> used to verify Gumroad License Keys.</li>
+        </ul>
+      </section>
+
+      <section class="section card">
+        <h2>Data retention</h2>
+        <p>License information remains in local browser storage until the user clears it from the extension popup or removes the extension.</p>
+        <p>Screenshots are saved as local downloads and are managed by the user.</p>
+      </section>
+
+      <section class="section card">
+        <h2>Contact</h2>
+        <p>For privacy questions or support requests, contact the developer:</p>
+        <p><a class="link" href="mailto:dq2017@hotmail.com">dq2017@hotmail.com</a></p>
+      </section>
+
+      <footer class="footer">
+        <a class="link" href="index.html">Home</a> · <a class="link" href="support.html">Support</a>
+      </footer>
+    </main>
+  </body>
+</html>
