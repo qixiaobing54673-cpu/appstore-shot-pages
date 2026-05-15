@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppFrame Studio Support</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      line-height: 1.6;
+      color: #111827;
+    }
+    h1 { font-size: 34px; }
+    h2 { margin-top: 32px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>AppFrame Studio Support</h1>
+
+  <p>
+    AppFrame Studio is a native macOS app for creating App Store screenshots.
+    You can import real app screenshots, apply templates, customize fonts,
+    colors, copy, background images, and export store-ready assets.
+  </p>
+
+  <h2>Contact Support</h2>
+  <p>
+    If you need help, have feedback, or want to report a problem, please contact:
+  </p>
+  <p>
+    <a href="mailto:dq2017@hotmail.com">dq2017@hotmail.com</a>
+  </p>
+
+  <h2>Common Questions</h2>
+  <p><strong>How do I create screenshots?</strong></p>
+  <p>
+    Import your screenshots, choose a template, adjust text and layout, then export
+    the final images for App Store Connect.
+  </p>
+
+  <p><strong>Can I change fonts, colors, and backgrounds?</strong></p>
+  <p>
+    Yes. AppFrame Studio supports customizable fonts, colors, marketing copy,
+    and replaceable background images.
+  </p>
+
+  <p><strong>Does it support Mac App Store screenshots?</strong></p>
+  <p>
+    Yes. The app can export Mac App Store-ready screenshot sizes such as
+    2880×1800 PNG.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>
+    AppFrame Studio processes your imported screenshots locally on your Mac.
+  </p>
+</body>
+</html>
